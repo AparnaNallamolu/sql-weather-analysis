@@ -28,5 +28,7 @@ Next, I would use real weather data for a
 longer period and add a chart.
 
 ## How to run
+```bash
 pip install pandas
-python sql_weather_project_github.py
+python sql_weather_project.py
+```
